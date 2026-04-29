@@ -1,0 +1,17 @@
+# Terraform downloaded providers — never commit these
+.terraform/
+.terraform.lock.hcl
+
+# State files — contain sensitive data
+*.tfstate
+*.tfstate.backup
+*.tfstate.lock.info
+
+# Sensitive variable files
+*.tfvars.json
+override.tf
+override.tf.json
+
+# Crash logs
+crash.log
+crash.*.log
